@@ -1,0 +1,17 @@
+{
+  "name": "office-skills",
+  "owner": {
+    "name": "Jaymie Gerena"
+  },
+  "metadata": {
+    "description": "Office, business, content, finance, and personal-productivity skills, plus a custom content engine."
+  },
+  "plugins": [
+    {
+      "name": "office-skills",
+      "source": "./plugins/office-skills",
+      "description": "137 skills across business ops, investing, content/brand, documents, PDFs, and automation — including the custom /content-engine.",
+      "version": "1.0.0"
+    }
+  ]
+}
